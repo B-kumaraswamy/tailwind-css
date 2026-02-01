@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --custom-blue : #023047;
+    --amber-500 : #f59e0b;
+}
+
+.bg-custom-blue {
+    background-color: var(--custom-blue);
+}
+
+.custom-border-color {
+    border-color: var(--amber-500);
+}
+
+.input-color {
+    color: var(--amber-500);
+}
+
+@utility button {
+    padding : 20px;
+    margin-left : 30px;
+    max-width : 200px;
+    background-color: #0bfcdb;
+    border-color : #58fc0b;
+    border-radius : 10px;
+    border-width : 10px;
+    color : #7b7cf1;
+}
+
+@import "../node_modules/astyles.css";
+@plugin 'tailwindcss-animate';
